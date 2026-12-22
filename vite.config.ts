@@ -6,6 +6,8 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // Use relative asset paths so builds work on both root domains and GitHub Pages subpaths (e.g. /profile./)
+    base: './',
     plugins: [
       react(),
       tailwindcss(),

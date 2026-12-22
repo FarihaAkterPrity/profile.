@@ -1,3 +1,12 @@
+import projectAcademicMl from '../assets/images/project_academic_ml_1797621140431.jpg';
+import projectStudentRetention from '../assets/images/project_student_retention_1797621140332.jpg';
+import projectSalesDashboard from '../assets/images/project_sales_dashboard_1797621141200.jpg';
+import projectInventoryDb from '../assets/images/project_inventory_db_1797621141063.jpg';
+import projectCustomerChurn from '../assets/images/project_customer_churn_1797621696300.jpg';
+import projectExpenseTracker from '../assets/images/project_expense_tracker_1797621695683.jpg';
+import projectHospitalSql from '../assets/images/project_hospital_sql_1797621695407.jpg';
+import projectSentimentNlp from '../assets/images/project_sentiment_nlp_1797621696796.jpg';
+
 export type ProjectCategory = 'All' | 'Machine Learning' | 'Analytics & BI' | 'Database';
 
 export interface ProjectItem {
@@ -79,7 +88,7 @@ export const PROFILE = {
    * Uploaded profile photo path.
    * For GitHub Pages, you can replace this with './assets/profile.jpg' after uploading.
    */
-  photoPath: '/assets/aistudio/WhatsApp_Image_2026-12-19_at_12.44.31_AM_3ce62453.jpeg',
+  photoPath: './assets/aistudio/WhatsApp_Image_2026-12-19_at_12.44.31_AM_3ce62453.jpeg',
   introParagraphs: [
     "Hello! I'm Fariha Akter Prity, a Computer Science and Engineering undergraduate at American International University-Bangladesh (AIUB), passionate about Data Analytics, Data Visualization, and Machine Learning.",
     'I enjoy transforming raw data into meaningful insights through analytical thinking, programming, and visualization. My goal is to solve real-world problems using data-driven approaches and continuously develop my technical skills.',
@@ -109,7 +118,7 @@ export const PROFILE = {
      * Points directly to your uploaded resume PDF.
      * To replace it later, upload a new PDF and update this path.
      */
-    filePath: '/assets/aistudio/Fariha_Prity_Resume_f3eb22fa.pdf',
+    filePath: './assets/aistudio/Fariha_Prity_Resume_f3eb22fa.pdf',
     downloadFilename: 'Fariha_Akter_Prity_Resume.pdf',
     message:
       'Review my academic background, technical skills, research projects, and leadership experience. Use the buttons below to download my resume PDF or open it in a new tab.',
@@ -208,7 +217,7 @@ export const PROJECTS: ProjectItem[] = [
       'Comparative modeling setup across Logistic Regression, Random Forest, XGBoost, and CatBoost',
       'Interactive risk simulator illustrating SHAP-style feature contributions',
     ],
-    image: '/src/assets/images/project_academic_ml_1797621140431.jpg',
+    image: projectAcademicMl,
     imageAlt: 'Editorial visualization of layered decision tree nodes representing machine learning classification models',
     githubUrl: '',
     liveDemoUrl: '',
@@ -230,7 +239,7 @@ export const PROJECTS: ProjectItem[] = [
       'Semester-by-semester retention heatmap and factor breakdown',
       'Clear analytical presentation designed for academic review',
     ],
-    image: '/src/assets/images/project_student_retention_1797621140332.jpg',
+    image: projectStudentRetention,
     imageAlt: 'Editorial flat-lay showing cohort flow lines on warm cream paper cards beside a brass compass',
     githubUrl: '',
     liveDemoUrl: '',
@@ -252,7 +261,7 @@ export const PROJECTS: ProjectItem[] = [
       'Revenue and profit comparison chart across product categories',
       'Clean layout structured for quick executive review',
     ],
-    image: '/src/assets/images/project_sales_dashboard_1797621141200.jpg',
+    image: projectSalesDashboard,
     imageAlt: 'Minimalist overhead editorial composition of layered paper bar columns and trend ribbons in charcoal, beige, and teal',
     githubUrl: '',
     liveDemoUrl: '',
@@ -274,7 +283,7 @@ export const PROJECTS: ProjectItem[] = [
       'Interactive SQL query runner with instant low-stock and valuation views',
       'Copyable SQL scripts ready for MySQL, PostgreSQL, or SQL Server',
     ],
-    image: '/src/assets/images/project_inventory_db_1797621141063.jpg',
+    image: projectInventoryDb,
     imageAlt: 'Isometric still life of interlocking matte ivory blocks and charcoal trays connected by slender teal rods',
     githubUrl: '',
     liveDemoUrl: '',
@@ -296,7 +305,7 @@ export const PROJECTS: ProjectItem[] = [
       'Recency vs. Monetary scatter plot highlighting churn exposure',
       'Actionable retention playbooks mapped to each behavioral segment',
     ],
-    image: '/src/assets/images/project_customer_churn_1797621696300.jpg',
+    image: projectCustomerChurn,
     imageAlt: 'Minimalist ceramic disc and wooden sphere clusters on a stone tray representing customer segmentation',
     githubUrl: '',
     liveDemoUrl: '',
@@ -318,7 +327,7 @@ export const PROJECTS: ProjectItem[] = [
       'Interactive savings target slider projecting year-end surplus or gap',
       'Category spend breakdown and monthly income-vs-expense trend chart',
     ],
-    image: '/src/assets/images/project_expense_tracker_1797621695683.jpg',
+    image: projectExpenseTracker,
     imageAlt: 'Overhead flat-lay of cream ledger paper, brass ruler, charcoal pen, and stepped teal balance blocks',
     githubUrl: '',
     liveDemoUrl: '',
@@ -340,7 +349,7 @@ export const PROJECTS: ProjectItem[] = [
       'Interactive department comparison chart with clinical threshold cues',
       'Copyable analytical SQL statements using GROUP BY and aggregations',
     ],
-    image: '/src/assets/images/project_hospital_sql_1797621695407.jpg',
+    image: projectHospitalSql,
     imageAlt: 'Porcelain tray with orderly frosted glass tiles, charcoal dividers, and teal strips representing clinical data tables',
     githubUrl: '',
     liveDemoUrl: '',
@@ -362,7 +371,7 @@ export const PROJECTS: ProjectItem[] = [
       'Topic and polarity filtering updating review distribution bars',
       'Transparent keyword attribution highlighting positive and negative signals',
     ],
-    image: '/src/assets/images/project_sentiment_nlp_1797621696796.jpg',
+    image: projectSentimentNlp,
     imageAlt: 'Sculptural wave of ivory, beige, charcoal, and teal paper fins representing sentiment polarity',
     githubUrl: '',
     liveDemoUrl: '',
